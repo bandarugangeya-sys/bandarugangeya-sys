@@ -24,7 +24,7 @@
 | **Languages** | Core Java, OOP, Java-8 Features, Exception Handling, Collection FrameWork |
 | **Backend** | JDBC, Servlets, JSP, Hibernate With(ORM/JPA), Exploring Spring |
 | **Frontend** | HTML5, JavaScript |
-| **Databases** | SQL, PL/SQL, MySQL, Oracle SQL |
+| **Databases** | SQL, MySQL, Oracle SQL |
 | **Tools** | Git, GitHub, VS Code, Eclipse |
 
 ---
