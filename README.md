@@ -21,7 +21,7 @@
 
 | Category | Technologies |
 |----------|--------------|
-| **Languages** | Core Java, Java-8 Features, Exception Handling, Collection FrameWork |
+| **Languages** | Core Java, OOP, Java-8 Features, Exception Handling, Collection FrameWork |
 | **Backend** | JDBC, Servlets, JSP, Hibernate With(ORM/JPA), Exploring Spring |
 | **Databases** | SQL, PL/SQL, MySQL, Oracle SQL |
 | **Tools** | Git, GitHub, VS Code, Eclipse |
